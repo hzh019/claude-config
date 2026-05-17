@@ -1,0 +1,19 @@
+# Sensitive settings (API keys, tokens)
+settings.json
+settings.local.json
+
+# Conversation and session data (potentially sensitive)
+history.jsonl
+sessions/
+projects/
+
+# Telemetry and analytics
+telemetry/
+
+# Internal cache and backups
+cache/
+backups/
+file-history/
+
+# Internal markers
+.last-cleanup
